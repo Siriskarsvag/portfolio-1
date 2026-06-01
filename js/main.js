@@ -12,7 +12,7 @@ app.innerHTML = `
 
         <div class="project-grid">
             <article class="project">
-                <a href="https://github.com/Siriskarsvag/html-css-skarsvaag">
+                <a href="https://siriskarsvag.github.io/html-css-skarsvaag/">
                     <img src="assets/images/rainydaysHTML.jpg" alt="Screenshot of Rainy Days project" />
                 </a>
                 <h3>Project 1: Rainy Days</h3>
@@ -24,7 +24,7 @@ app.innerHTML = `
             </article>
 
             <article class="project">
-                <a href="https://github.com/Siriskarsvag/Semeter-Project1-Siriskarsvag">
+                <a href="https://siriskarsvag.github.io/Semeter-Project1-Siriskarsvag/">
                     <img src="assets/images/SemesterProject1.jpg" alt="Screenshot of Semester Project 1" />
                 </a>
                 <h3>Project 2: Semester Project 1</h3>
