@@ -59,8 +59,8 @@ app.innerHTML = `
         <div id="documents">
             <h2>Documents</h2>
             <div class="links">
-                <a href="#">CV / Resume</a>
-                <a href="#">Cover Letter</a>
+                <a href="./assets/Siri-Skarsvag-CV.pdf" target="_blank"> CV / Resume </a>
+                <a href="./assets/Siri_Skarsvag_Cover_Letter.pdf" target="_blank">Cover Letter</a>
             </div>
         </div>
     </section>
