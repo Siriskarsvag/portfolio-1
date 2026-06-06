@@ -1,7 +1,6 @@
 # Portfolio 1
 
-<img width="1914" height="787" alt="Portfolio 1" src=<img width="958" height="443" alt="image" src="https://github.com/user-attachments/assets/719601cb-e4cb-4985-9dd9-bb939f6d6bd4" />
-" />
+<img width="958" height="443" alt="image" src="https://github.com/user-attachments/assets/719601cb-e4cb-4985-9dd9-bb939f6d6bd4" />
 
 
 Portfolio webpage. 
@@ -33,10 +32,10 @@ git clone [https://github.com/Siriskarsvag/portfolio-1]
 Open the project using Live server
 
 ## Live Site
-[https://siriskarsvag.github.io/portfolio-1/#documents]
+https://siriskarsvag.github.io/portfolio-1/#documents
 
 ## Repository
-[https://github.com/Siriskarsvag/portfolio-1]
+https://github.com/Siriskarsvag/portfolio-1
 
 ## Contact
 
