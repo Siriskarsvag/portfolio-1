@@ -28,7 +28,7 @@ app.innerHTML = `
                     <img src="assets/images/SemesterProject1.jpg" alt="Screenshot of Semester Project 1" />
                 </a>
                 <h3>Project 2: Semester Project 1</h3>
-                <p>A informational website for a community science museum. Project was built using HTML and CSS only.</p>
+                <p>A informational website for a community science museum. Project was origianally built using HTML and CSS only.</p>
                 <div class="links">
                     <a href="https://github.com/Siriskarsvag/Semeter-Project1-Siriskarsvag" target="_blank">View on GitHub</a>
                     <a href="https://siriskarsvag.github.io/Semeter-Project1-Siriskarsvag/" target="_blank">View Live</a>

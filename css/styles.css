@@ -76,8 +76,8 @@ nav a {
 }
 
 .project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-direction: row;
     gap: 24px;
 }
 
@@ -98,9 +98,20 @@ nav a {
 }
 
 .about-documents {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
+    display: flex;
+    flex-direction: row;
     gap: 4rem;
     align-items: start;
+}
+
+@media screen and (max-width: 600px) {
+    .project-grid {
+        flex-direction: column;
+    }
+
+    .about-documents {
+        flex-direction: column;
+    }
+
 }
 
